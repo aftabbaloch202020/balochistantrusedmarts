@@ -1,0 +1,6 @@
+{
+  "name": "Balochistan Trusted Mart",
+  "description": "A professional and trustworthy Pakistani e-commerce marketplace featuring traditional Balochi goods, electronics, fashion, groceries, and premium local products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
